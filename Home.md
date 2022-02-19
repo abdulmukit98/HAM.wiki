@@ -8,7 +8,7 @@ Welcome to the HAM wiki!
 * If your host is **Windows**, Install ch340g driver
     * [EXE](https://github.com/abdulmukit98/peripherals/blob/main/_files/CH341SER.EXE)  
     * [ZIP](https://github.com/abdulmukit98/peripherals/blob/main/_files/CH341SER.ZIP)
-* Android Studio is must for writing application. Make sure you use the **BumbleBee** version. The minimum sdk of your app should be nougat.
+* Android Studio is must for writing application. Make sure you use the **BumbleBee** version. The minimum sdk of your app should be nougat 7.1.
 
 
 
