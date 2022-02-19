@@ -11,6 +11,7 @@ Welcome to the HAM wiki!
 * Android Studio is must for writing application. Make sure you use the **BumbleBee** version. The minimum sdk of your app should be nougat 7.1.
 * Since we are using **Bluetooth Communication protocol** android emulator is for no use. Test your application using **USB Debagging** feature.
 * Finally create a branch in your name and start coding.
+* Keep your track on the **Burndown Chart** [here](https://github.com/users/abdulmukit98/projects/3)
 
 Enjoy! 
 
