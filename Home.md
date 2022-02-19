@@ -1,6 +1,6 @@
 Welcome to the HAM wiki!
 
-### Index
+### Prerequisite
 
 * [Git Bash](https://github.com/abdulmukit98/HAM/wiki/Git-Bash)
 * [Fritzing](https://github.com/abdulmukit98/HAM/wiki/Fritzing)
@@ -12,4 +12,4 @@ Welcome to the HAM wiki!
 
 
 
-<br><br><br><br>
+<br><br><br><br><br><br>
