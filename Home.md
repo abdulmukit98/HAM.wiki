@@ -11,7 +11,5 @@ Welcome to the HAM wiki!
 * Android Studio with **usb debugging**
 * Finally create a branch in your name and start coding.
 
-Enjoy! 
-
 
 <br><br><br><br><br><br>
