@@ -1,0 +1,1 @@
+![schematic](https://github.com/abdulmukit98/HAM/blob/main/_images/schematic.png)
