@@ -3,4 +3,4 @@
 * [Fritzing](https://github.com/abdulmukit98/HAM/wiki/Fritzing)
 * [Schematic](https://github.com/abdulmukit98/HAM/wiki/Schematic)
 * Hardware Sprint
-* Software Sprint
+* Android Sprint
