@@ -6,7 +6,7 @@
     * HC-05 Interfacing
     * HC-05 AT Mode
     * Sensor principals
-    * Relay (optional)
+    * Relay (Optional)
     * Data Log (Firebase - Optional)
 * Android Sprint
     * Bluetooth permission 
